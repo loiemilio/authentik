@@ -21,7 +21,7 @@ Our [enterprise offer](https://goauthentik.io/pricing) can also be used as a sel
 
 ## Installation
 
-For small/test setups it is recommended to use Docker Compose; refer to the [documentation](https://goauthentik.io/docs/installation/docker-compose/?utm_source=github).
+For small/test setups it is recommended to use Docker Compose; refer to the [documentation](https://docs.goauthentik.io/install-config/install/docker-compose/?utm_source=github).
 
 For bigger setups, there is a Helm Chart [here](https://github.com/goauthentik/helm). This is documented [here](https://goauthentik.io/docs/installation/kubernetes/?utm_source=github).
 
